@@ -1,0 +1,31 @@
+{
+  "name": "@ascii-anime/core",
+  "version": "0.1.0",
+  "description": "Core types and utilities for ASCII animation players",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "keywords": [
+    "ascii",
+    "animation",
+    "player"
+  ],
+  "license": "MIT"
+}

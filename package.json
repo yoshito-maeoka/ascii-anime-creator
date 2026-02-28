@@ -1,0 +1,17 @@
+{
+  "name": "ascii-anime-creator",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Convert video to ASCII animation with CLI and web players",
+  "scripts": {
+    "build": "pnpm -r build",
+    "dev": "pnpm -r --parallel dev"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=18"
+  }
+}

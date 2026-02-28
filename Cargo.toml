@@ -1,0 +1,42 @@
+[package]
+name = "ascii-anime"
+version = "0.1.0"
+edition = "2024"
+authors = ["yoshito"]
+description = "Convert video to ASCII animation data for web playback"
+license = "MIT"
+keywords = ["ascii", "animation", "video", "cli", "terminal"]
+categories = ["command-line-utilities", "multimedia::video"]
+
+[dependencies]
+# CLI
+clap = { version = "4", features = ["derive", "env"] }
+
+# Image processing
+image = "0.25"
+imageproc = "0.25"
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+serde_yml = "0.0.12"
+
+# Terminal & Progress
+crossterm = "0.28"
+indicatif = { version = "0.17", features = ["rayon"] }
+
+# Parallelism
+rayon = "1.10"
+
+# Error handling
+thiserror = "2"
+anyhow = "1"
+
+# Utilities
+tempfile = "3"
+chrono = { version = "0.4", features = ["serde"] }
+
+[dev-dependencies]
+assert_cmd = "2"
+predicates = "3"
+proptest = "1"

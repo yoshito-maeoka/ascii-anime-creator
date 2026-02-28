@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(cargo --version:*)",
+      "Bash(cargo init:*)",
+      "Bash(cargo build:*)",
+      "Bash(cargo run:*)",
+      "Bash(./target/release/ascii-anime convert:*)",
+      "Bash(pnpm -r build:*)"
+    ]
+  }
+}

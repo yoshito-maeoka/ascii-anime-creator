@@ -68,7 +68,8 @@ export function renderFrameToHtml(frame: string): string {
   // First, escape the entire frame, then restore and convert color spans
   let result = ''
   let lastIndex = 0
-  const spanRegex = /<span class="([^"]+)">([^<]*)<\/span>/g
+  // Use lazy match (.*?) to handle content containing < or > characters
+  const spanRegex = /<span class="([^"]+)">([\s\S]*?)<\/span>/g
   let match
 
   while ((match = spanRegex.exec(frame)) !== null) {

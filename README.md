@@ -1,5 +1,8 @@
 # ASCII Anime Creator
 
+  [![Built with Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-blueviolet)](https://claude.ai/code)                             
+
+
 Convert video files to ASCII animations with a powerful Rust CLI and play them back with Vue or React web components.
 
 ## Features
